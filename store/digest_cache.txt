@@ -1,0 +1,2 @@
+ghcr.io/nazarborodavka/owlbear-tracker-v2:master-41 sha256:cea4ff70a67237d154e9ebb8a6a20c2b73ae73b2a46cba994b3f2753c93d35ae
+ghcr.io/nazarborodavka/owlbear-tracker:master-130 sha256:0135561ecbc0f21787f6a02eed72e21a326b09224a5050c3045bdfd47df231a0
